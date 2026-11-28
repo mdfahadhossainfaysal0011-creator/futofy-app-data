@@ -1,8 +1,8 @@
 {
-    "version": 5,
-    "sha256": "28c99ae1121822a7d0858948d8d08b3dc894fca6ae0d95fc023dd357b8c9606b",
-    "signature": "ed25519:w3mBqY14JaTelmPBbqNKdsB3LqMjZT7V1Fb9fXlVeuT5x9i48BjbTL6RlMa/WLa+ck4zDyfkyr5Y3YFEuodxCg==",
-    "bytes": 700,
-    "published_at": "2026-11-28T18:15:02+00:00",
-    "url": "https://cdn.jsdelivr.net/gh/mdfahadhossainfaysal0011-creator/futofy-app-data@ade270a/futofy/v5.json"
+    "version": 6,
+    "sha256": "6102c707e7012220a6c85949797501bc061f92a2e84ec2a6d5b7519fe5070b80",
+    "signature": "ed25519:4bEaRWDNgXeui+vvuQWStrOa7vxndNe1hGcTgS/B5wnKgixi3v6q1dtDUThAdg8KxP3OwNzEvUT0WCGB3tWgBg==",
+    "bytes": 701,
+    "published_at": "2026-11-28T18:47:40+00:00",
+    "url": "https://cdn.jsdelivr.net/gh/mdfahadhossainfaysal0011-creator/futofy-app-data@ce9c21d/futofy/v6.json"
 }
